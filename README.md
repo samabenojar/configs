@@ -2,12 +2,24 @@
 
 Dotfiles managed with GNU Stow. Each top-level folder is a package.
 
+## New device
+
 ```sh
 sudo apt install git stow neovim tmux
-mkdir -p ~/.omp/agent
+mkdir -p ~/.config ~/.omp/agent
 git clone https://github.com/samabenojar/configs.git ~/projects/configs
-cd ~/projects/configs && stow --no-folding nvim tmux omp
+cd ~/projects/configs
+stow nvim tmux
+stow --no-folding omp
 ```
 
-Existing targets (for example `~/.tmux.conf`) must be moved aside first. omp state
-(`agent.db`, sessions, credentials) is deliberately not tracked. Log in per device.
+- Create `~/.config` and `~/.omp/agent` first. If they are missing, Stow folds them into a
+  single symlink and other apps write their files into this repo.
+- `nvim` is stowed with folding, so `~/.config/nvim` is one symlink to the repo. New plugin
+  files created there land in the repo.
+- `omp` is stowed with `--no-folding` because omp keeps state (`agent.db`, sessions,
+  credentials) in `~/.omp/agent`. That directory stays real. Only the tracked files are
+  symlinks. A new file such as an extension under `~/.omp/agent/extensions/` is NOT in the
+  repo: create it in `omp/.omp/agent/extensions/` and run `stow --no-folding omp` again.
+- Existing targets (for example `~/.tmux.conf`) must be moved aside first.
+- omp credentials are not tracked. Log in per device.
