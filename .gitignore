@@ -1,0 +1,5 @@
+omp/.omp/agent/*
+!omp/.omp/agent/AGENTS.md
+!omp/.omp/agent/config.yml
+!omp/.omp/agent/keybindings.yml
+!omp/.omp/agent/extensions/

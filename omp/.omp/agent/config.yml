@@ -1,0 +1,39 @@
+modelRoles:
+  tiny: anthropic/claude-haiku-5-5
+  commit: anthropic/claude-haiku-5-5:low
+  task: anthropic/claude-haiku-5-5:high
+  plan: anthropic/claude-opus-5-5:high
+  advisor: anthropic/claude-opus-5-5:medium
+  slow: anthropic/claude-opus-5-5:high
+  vision: anthropic/claude-sonnet-5-5:high
+  designer: anthropic/claude-opus-5-5:medium
+  smol: anthropic/claude-haiku-5-5:medium
+  PR: anthropic/claude-sonnet-5-5:medium
+  memory: anthropic/claude-sonnet-5-5
+  dictation: local/parakeet-tdt-0.6b-v3
+  speech: local/kokoro
+  default: anthropic/claude-sonnet-5-5:medium
+symbolPreset: nerd
+composer:
+  shape: box
+theme:
+  dark: dark-poimandres
+  light: light-poimandres
+setupVersion: 2
+dev:
+  autoqaConsent: granted
+advisor:
+  enabled: true
+prewalk:
+  enabled: false
+codexResets:
+  autoRedeem: "no"
+defaultThinkingLevel: auto
+stt:
+  enabled: true
+speech:
+  enabled: false
+statusLine:
+  separator: none
+claudeResets:
+  autoRedeem: "no"
