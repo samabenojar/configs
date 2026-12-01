@@ -14,8 +14,12 @@ return {
 
         telescope.setup({
             defaults = {
+                path_display = { "filename_first" },
+                layout_strategy = "vertical",
+                layout_config = { vertical = { preview_height = 0.4, width = 0.95 } },
                 mappings = {
                     i = {
+                        ["<M-p>"] = require("telescope.actions.layout").toggle_preview,
                         ["<C-t>"] = open_with_trouble,
                     },
 
@@ -36,6 +40,10 @@ return {
 
         vim.keymap.set("n", "<leader>fg", builtin.live_grep, {
             desc = "Find text",
+        })
+
+        vim.keymap.set("n", "<leader>/", builtin.current_buffer_fuzzy_find, {
+            desc = "Fuzzy search current buffer",
         })
 
         vim.keymap.set("n", "<leader>fh", builtin.help_tags, {

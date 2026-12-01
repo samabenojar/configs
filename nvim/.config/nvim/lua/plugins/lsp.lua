@@ -41,6 +41,7 @@ return {
         vim.lsp.enable("jsonls")
         vim.lsp.enable("marksman")
         vim.lsp.enable("pyright")
+        vim.lsp.enable("postgres_lsp")
         vim.lsp.enable("rust_analyzer")
     end,
 }
