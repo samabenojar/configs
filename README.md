@@ -23,3 +23,10 @@ stow --no-folding omp
   repo: create it in `omp/.omp/agent/extensions/` and run `stow --no-folding omp` again.
 - Existing targets (for example `~/.tmux.conf`) must be moved aside first.
 - omp credentials are not tracked. Log in per device.
+
+## Theme
+
+The `lifestream` colourscheme lives in `nvim/.config/nvim/colors/` and `nvim/.config/nvim/lua/lifestream/`,
+with a matching lualine theme. It replaces poimandres in nvim and is the dark theme in omp. Palette
+notes, terminal themes (Alacritty, Ghostty, kitty, WezTerm, Windows Terminal) and check scripts are in
+`docs/lifestream/`.
