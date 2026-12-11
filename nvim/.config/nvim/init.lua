@@ -10,4 +10,6 @@ if vim.g.vscode then
     require("config.vscode")
 else
     require("config.lazy")
+    require("lifestream").setup({ transparent = true })
+    vim.cmd.colorscheme("lifestream")
 end
