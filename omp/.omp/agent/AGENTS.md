@@ -46,3 +46,11 @@ so keep local requests bounded and avoid concurrent resident models. For larger
 OMP contexts, raise WSL to 24 GiB before increasing Ollama's context allocation.
 Inspect actual allocation with `ollama ps` rather than assuming the model's
 advertised maximum.
+
+## Hand-write mode
+
+When the current repo's AGENTS.md or CLAUDE.md contains `Hand-write mode: on`, read skill://handwrite-drills before generating any Python or Rust code and follow it. In other repos, use the skill only when the user asks to enable hand-write mode or asks whether a construct is covered by the drills.
+
+## Commits and pushes
+
+Never add a `Co-authored-by: Claude` trailer, a "Generated with Claude" line, or any other AI attribution to commit messages, PR bodies, or pushes. Write commit messages as plain subject and body only.

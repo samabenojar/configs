@@ -10,8 +10,8 @@ modelRoles:
   smol: anthropic/claude-haiku-5-5:medium
   PR: anthropic/claude-sonnet-5-5:medium
   memory: anthropic/claude-sonnet-5-5
-  dictation: local/parakeet-tdt-0.6b-v3
-  speech: local/kokoro
+  dictation: local/fluid-speech-pro
+  speech: local/phonon-31m
   default: anthropic/claude-sonnet-5-5:medium
 symbolPreset: nerd
 composer:
@@ -19,7 +19,7 @@ composer:
 theme:
   dark: lifestream
   light: light-poimandres
-setupVersion: 2
+setupVersion: 3
 dev:
   autoqaConsent: granted
 advisor:
@@ -27,7 +27,8 @@ advisor:
 prewalk:
   enabled: false
 codexResets:
-  autoRedeem: "no"
+  autoRedeem5h: no
+  autoRedeemWeekly: no
 defaultThinkingLevel: auto
 stt:
   enabled: true
@@ -35,5 +36,9 @@ speech:
   enabled: false
 statusLine:
   separator: none
+  transparent: true
 claudeResets:
-  autoRedeem: "no"
+  autoRedeem5h: no
+  autoRedeemWeekly: no
+update:
+  auto: false
