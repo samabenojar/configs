@@ -15,7 +15,18 @@ return {
         },
     },
 
-    opts = {},
+    opts = {
+        code = {
+            style = "full",
+            width = "full",
+            left_margin = 0,
+            left_pad = 0,
+            background_inset = 0,
+            border = "thick",
+            highlight = "RenderMarkdownCode",
+            highlight_border = "RenderMarkdownCodeBorder",
+        },
+    },
 
     config = function(_, opts)
         require("render-markdown").setup(opts)
@@ -43,9 +54,6 @@ return {
         set_markdown_text_color()
 
         local function set_highlights()
-            vim.api.nvim_set_hl(0, "RenderMarkdownCode", {
-                bg = "#303030",
-            })
             vim.api.nvim_set_hl(0, "RenderMarkdownCodeInline", {
                 fg = "#00D7D7",
                 bg = "NONE",
