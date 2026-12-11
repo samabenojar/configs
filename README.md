@@ -30,3 +30,16 @@ The `lifestream` colourscheme lives in `nvim/.config/nvim/colors/` and `nvim/.co
 with a matching lualine theme. It replaces poimandres in nvim and is the dark theme in omp. Palette
 notes, terminal themes (Alacritty, Ghostty, kitty, WezTerm, Windows Terminal) and check scripts are in
 `docs/lifestream/`.
+
+## Setups
+
+- **nvim** (`nvim/.config/nvim`): lazy.nvim plugin manager (`lua/config/lazy.lua`, specs in
+  `lua/plugins/`). Covers LSP with Mason, blink completion, conform formatting, gitsigns, oil,
+  image previews, and the claudecode and omp bridges. `lua/config/vscode.lua` loads instead when
+  running under VS Code. `lazy-lock.json` pins plugin versions.
+- **tmux** (`tmux/.tmux.conf`): prefix is `Ctrl-Space`. `|` and `-` split panes in the current
+  directory, `h/j/k/l` move between panes, `z` zooms, `r` reloads. Vi copy mode with yank to the
+  Windows clipboard via `clip.exe` (WSL).
+- **omp** (`omp/.omp/agent`): `config.yml` (model roles, theme), `keybindings.yml`, `AGENTS.md`
+  (local and cloud model routing), the `lifestream` theme, and extensions in `extensions/`
+  (upstream digest, speech toggle, learning capture, nvim bridge).
