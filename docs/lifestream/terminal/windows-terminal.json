@@ -1,0 +1,23 @@
+{
+  "name": "Lifestream",
+  "background": "#111820",
+  "foreground": "#D9E6E5",
+  "cursorColor": "#83D6A2",
+  "selectionBackground": "#28434A",
+  "black": "#1B2830",
+  "red": "#E58D99",
+  "green": "#83D6A2",
+  "yellow": "#E8CA82",
+  "blue": "#82B9EB",
+  "purple": "#C5A0EA",
+  "cyan": "#7FD1CE",
+  "white": "#D9E6E5",
+  "brightBlack": "#5B7578",
+  "brightRed": "#F0A8B1",
+  "brightGreen": "#9DE3B6",
+  "brightYellow": "#F2DA9E",
+  "brightBlue": "#9CCBF2",
+  "brightPurple": "#D6BAF2",
+  "brightCyan": "#9FE0DE",
+  "brightWhite": "#EEF6F5"
+}
