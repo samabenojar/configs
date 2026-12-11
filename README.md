@@ -34,12 +34,14 @@ notes, terminal themes (Alacritty, Ghostty, kitty, WezTerm, Windows Terminal) an
 ## Setups
 
 - **nvim** (`nvim/.config/nvim`): lazy.nvim plugin manager (`lua/config/lazy.lua`, specs in
-  `lua/plugins/`). Covers LSP with Mason, blink completion, conform formatting, gitsigns, oil,
-  image previews, and the claudecode and omp bridges. `lua/config/vscode.lua` loads instead when
+  `lua/plugins/`). Covers LSP with Mason, blink completion, conform formatting (jq for JSON), gitsigns, oil,
+  snacks, lualine, noice, lazygit, codediff, a run runner, image previews, and the claudecode and omp bridges. `lua/config/vscode.lua` loads instead when
   running under VS Code. `lazy-lock.json` pins plugin versions.
-- **tmux** (`tmux/.tmux.conf`): prefix is `Ctrl-Space`. `|` and `-` split panes in the current
-  directory, `h/j/k/l` move between panes, `z` zooms, `r` reloads. Vi copy mode with yank to the
-  Windows clipboard via `clip.exe` (WSL).
+- **tmux** (`tmux/.tmux.conf`, helpers in `tmux/.tmux/`): prefix is `Ctrl-Space`. `|` and `-` split
+  panes in the current directory, `h/j/k/l` move between panes, `r` reloads. Vi copy mode yanks to
+  the Windows clipboard through `~/.tmux/clip.sh` (UTF-8 safe, WSL). Lifestream status bar, a
+  state-coloured active pane border, and a focus fade via `focus-fade.sh`. Truecolor and undercurl
+  passthrough are set for nvim.
 - **omp** (`omp/.omp/agent`): `config.yml` (model roles, theme), `keybindings.yml`, `AGENTS.md`
   (local and cloud model routing), the `lifestream` theme, and extensions in `extensions/`
   (upstream digest, speech toggle, learning capture, nvim bridge).
