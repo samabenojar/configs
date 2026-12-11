@@ -17,11 +17,20 @@ return {
             { "<leader>o", group = "OMP" },
             { "<leader>m", group = "Markdown", mode = "n" },
             { "<leader>x", group = "Problems / Lists" },
-            { "<leader>g", group = "Git worktrees" },
+            { "<leader>g", group = "Git" },
+            { "<leader>d", group = "Diff (window)" },
+            { "<leader>r", group = "Run" },
         },
     },
 
     keys = {
+        {
+            "<leader>g-",
+            function()
+                require("which-key").show({ keys = "<leader>", mode = "n" })
+            end,
+            desc = "Back to leader menu",
+        },
         {
             "<leader>?",
             function()

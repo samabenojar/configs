@@ -12,6 +12,7 @@ vim.opt.hlsearch = true
 
 vim.opt.scrolloff = 8
 vim.opt.signcolumn = "yes"
+vim.opt.cursorline = true
 
 vim.opt.wrap = true
 vim.opt.linebreak = true
@@ -27,4 +28,6 @@ vim.opt.completeopt = {
 
 vim.opt.diffopt:append("algorithm:histogram")
 vim.opt.diffopt:append("context:3")
+vim.opt.diffopt:remove("inline:char")
+vim.opt.diffopt:append("inline:word")
 

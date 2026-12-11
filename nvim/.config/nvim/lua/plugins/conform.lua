@@ -5,6 +5,7 @@ return {
         formatters_by_ft = {
             python = { "ruff_format" },
             lua = { "stylua" },
+            json = { "jq" },
         },
 
         format_on_save = {

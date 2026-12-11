@@ -76,15 +76,3 @@ vim.keymap.set({ "n", "v" }, "<leader>cf", function()
 end, {
     desc = "Format code",
 })
-
-vim.keymap.set("n", "<leader>jq", function()
-    local view = vim.fn.winsaveview()
-    vim.cmd("%!jq .")
-    if vim.v.shell_error ~= 0 then
-        vim.cmd("silent undo")
-        vim.notify("jq failed: invalid JSON", vim.log.levels.ERROR)
-    end
-    vim.fn.winrestview(view)
-end, {
-    desc = "Format buffer with jq",
-})

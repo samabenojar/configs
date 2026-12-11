@@ -162,6 +162,7 @@ function M.get(c, opts)
     hl["@lsp.type." .. k] = { link = target }
   end
   hl["@lsp.type.variable"] = {}
+  hl["@lsp.type.formatSpecifier"] = { fg = c.yellow }
   hl["@lsp.typemod.variable.readonly"] = { link = "@constant" }
   hl["@lsp.typemod.variable.defaultLibrary"] = { link = "@variable.builtin" }
   hl["@lsp.typemod.function.defaultLibrary"] = { link = "@function.builtin" }
