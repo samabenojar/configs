@@ -3,3 +3,4 @@ omp/.omp/agent/*
 !omp/.omp/agent/config.yml
 !omp/.omp/agent/keybindings.yml
 !omp/.omp/agent/extensions/
+!omp/.omp/agent/themes/
