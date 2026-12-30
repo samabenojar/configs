@@ -12,6 +12,13 @@ return {
                     return
                 end
 
+                if client:supports_method("textDocument/codeAction") then
+                    vim.keymap.set({ "n", "v" }, "<leader>la", vim.lsp.buf.code_action, {
+                        buffer = event.buf,
+                        desc = "LSP: code action",
+                    })
+                end
+
 
                 if
                     vim.bo[event.buf].filetype == "markdown"
@@ -42,6 +49,18 @@ return {
         vim.lsp.enable("marksman")
         vim.lsp.enable("pyright")
         vim.lsp.enable("postgres_lsp")
+        vim.lsp.config("rust_analyzer", {
+            settings = {
+                ["rust-analyzer"] = {
+                    assist = {
+                        expressionFillDefault = "default",
+                    },
+                },
+            },
+        })
+
         vim.lsp.enable("rust_analyzer")
+        -- needs `raco pkg install racket-langserver`
+        vim.lsp.enable("racket_langserver")
     end,
 }

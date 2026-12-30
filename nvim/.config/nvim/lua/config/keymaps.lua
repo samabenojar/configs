@@ -22,6 +22,11 @@ vim.keymap.set("n", "<C-l>", "<C-w>l")
 vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv")
 vim.keymap.set("v", "K", ":m '<-2<CR>gv=gv")
 
+vim.keymap.set("x", "<Tab>", ">gv", { desc = "Indent selection" })
+vim.keymap.set("x", "<S-Tab>", "<gv", { desc = "Dedent selection" })
+vim.keymap.set("n", "<Tab>", ">>", { desc = "Indent line" })
+vim.keymap.set("n", "<S-Tab>", "<<", { desc = "Dedent line" })
+
 vim.keymap.set("i", "<S-Tab>", function()
     if vim.fn.pumvisible() == 1 then
         return "<C-p>"

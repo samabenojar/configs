@@ -12,6 +12,7 @@ return {
                 "lua",
                 "bash",
                 "json",
+                "racket",
             },
 
             callback = function()

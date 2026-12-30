@@ -20,6 +20,8 @@ return {
             { "<leader>g", group = "Git" },
             { "<leader>d", group = "Diff (window)" },
             { "<leader>r", group = "Run" },
+            { "<leader>e", group = "Eval (Conjure)", mode = { "n", "v" } },
+            { "<leader>t", group = "Test" },
         },
     },
 
