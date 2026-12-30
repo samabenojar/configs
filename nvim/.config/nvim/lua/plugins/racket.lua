@@ -26,6 +26,17 @@ return {
         -- vim-sexp's default filetype list omits racket, so it would attach no mappings there.
         init = function()
             vim.g.sexp_filetypes = "clojure,scheme,lisp,timl,racket"
+            vim.api.nvim_create_autocmd("FileType", {
+                pattern = { "clojure", "scheme", "lisp", "timl", "racket" },
+                callback = function(ev)
+                    -- Scheduled so that vim-sexp's own FileType handler has created the mappings.
+                    vim.schedule(function()
+                        if vim.api.nvim_buf_is_valid(ev.buf) then
+                            require("config.sexp_descriptions")(ev.buf)
+                        end
+                    end)
+                end,
+            })
         end,
     },
     -- REPL evaluation; its mappings sit under <leader>e (<leader>eee evaluates the form at the cursor).
